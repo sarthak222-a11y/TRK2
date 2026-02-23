@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NEET Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>NEET Smart Study Planner</h1>
+
+<!-- COUNTDOWN -->
+<section>
+  <h2>NEET Countdown</h2>
+  <div id="countdown"></div>
+</section>
+
+<!-- STUDY TIMER -->
+<section>
+  <h2>Study Timer</h2>
+  <select id="subject">
+    <option>Physics</option>
+    <option>Chemistry</option>
+    <option>Biology</option>
+  </select>
+  <button onclick="startTimer()">Start</button>
+  <button onclick="stopTimer()">Stop</button>
+  <div id="timer">00:00:00</div>
+</section>
+
+<!-- DAILY TASKS -->
+<section>
+  <h2>Daily Tasks</h2>
+  <input id="taskInput" placeholder="Enter task">
+  <button onclick="addTask()">Add</button>
+  <ul id="taskList"></ul>
+</section>
+
+<!-- WEEKLY CHECKPOINT -->
+<section>
+  <h2>Weekly Checkpoints</h2>
+  <label><input type="checkbox"> Physics Target</label><br>
+  <label><input type="checkbox"> Chemistry Target</label><br>
+  <label><input type="checkbox"> Biology Target</label><br>
+  <label><input type="checkbox"> Weekly Test</label>
+</section>
+
+<!-- SYLLABUS TRACKER -->
+<section>
+  <h2>Syllabus Tracker</h2>
+  <table>
+    <tr>
+      <th>Chapter</th>
+      <th>Theory</th>
+      <th>PYQ</th>
+      <th>Revision</th>
+      <th>Mastered</th>
+    </tr>
+    <tr>
+      <td>Kinematics</td>
+      <td><input type="checkbox"></td>
+      <td><input type="checkbox"></td>
+      <td><input type="checkbox"></td>
+      <td><input type="checkbox"></td>
+    </tr>
+  </table>
+</section>
+
+<!-- TEST ANALYSIS -->
+<section>
+  <h2>Test Performance</h2>
+  <input id="testName" placeholder="Test Name">
+  <input id="phy" type="number" placeholder="Physics">
+  <input id="chem" type="number" placeholder="Chemistry">
+  <input id="bio" type="number" placeholder="Biology">
+  <button onclick="addTest()">Add Test</button>
+  <canvas id="marksChart"></canvas>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
